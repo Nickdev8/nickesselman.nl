@@ -3,4 +3,6 @@ services:
     build: .
     ports:
       - "3012:80"
+    env_file:
+      - .env.ntfy
     restart: unless-stopped
