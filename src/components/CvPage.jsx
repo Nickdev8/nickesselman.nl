@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import { useEffect, useRef, useState } from "react";
 
 import Footer from "./Footer";
@@ -153,7 +154,7 @@ export default function CvPage() {
         <p className="cv-document-footer">{content.footer}</p>
         <div className={`cv-print-control${dockPrintControl ? " is-docked" : ""}`}>
           <button className="cv-print-button" type="button" onClick={handleCvDownload}>
-            {content.print} <span aria-hidden="true">↗</span>
+            {content.print} <LinkArrow />
           </button>
         </div>
       </main>

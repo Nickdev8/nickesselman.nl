@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import { useEffect, useRef, useState } from "react";
 
 import { projectPath } from "../data/projects";
@@ -186,7 +187,7 @@ export default function ProjectCard({ item, index, locale }) {
         <p>{content.summary}</p>
         <div className="project-actions">
           <a className="text-link-left" href={cardHref}>
-            {locale === "nl" ? "Bekijk project" : "View project"} ↗
+            {locale === "nl" ? "Bekijk project" : "View project"} <LinkArrow />
           </a>
           {website ? (
             <a
@@ -195,7 +196,7 @@ export default function ProjectCard({ item, index, locale }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              {projectLinkLabel(website, locale)} ↗
+              {projectLinkLabel(website, locale)} <LinkArrow />
             </a>
           ) : null}
         </div>

@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import { useEffect, useState } from "react";
 import { localePath, useLocale, useLocalePath } from "../locale";
 
@@ -34,7 +35,7 @@ export default function SiteHeader() {
           href={`https://contact.nickesselman.nl${locale === "nl" ? "/nl/" : "/"}`}
         >
           {locale === "nl" ? "contact" : "contact"}{" "}
-          <span aria-hidden="true">↗</span>
+          <LinkArrow />
         </a>
         <span className="language-switch" aria-label="Language">
           <a

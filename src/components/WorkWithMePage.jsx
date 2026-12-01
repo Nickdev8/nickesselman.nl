@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import Footer from "./Footer";
 import SiteHeader from "./SiteHeader";
 import { t, useLocale } from "../locale";
@@ -54,7 +55,7 @@ export default function WorkWithMePage() {
           <a
             href={`https://contact.nickesselman.nl${locale === "nl" ? "/nl/" : "/"}`}
           >
-            Contact Nick Esselman ↗
+            Contact Nick Esselman <LinkArrow />
           </a>
         </section>
       </main>

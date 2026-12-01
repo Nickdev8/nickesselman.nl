@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import Footer from "./Footer";
 import SiteHeader from "./SiteHeader";
 import ProjectImage from "./ProjectImage";
@@ -75,7 +76,7 @@ export default function ProjectPage({ project }) {
                 target="_blank"
                 rel="noreferrer"
               >
-                {primaryLabel} ↗
+                {primaryLabel} <LinkArrow />
               </a>
             ) : null}
           </div>
@@ -132,11 +133,11 @@ export default function ProjectPage({ project }) {
               target="_blank"
               rel="noopener noreferrer"
             >
-              {projectLinkLabel(link, locale)} ↗
+              {projectLinkLabel(link, locale)} <LinkArrow />
             </a>
           ))}
           <a className="text-link" href={localePath("/work/", locale)}>
-            {t(locale, "More projects")} ↗
+            {t(locale, "More projects")} <LinkArrow />
           </a>
         </section>
       </main>

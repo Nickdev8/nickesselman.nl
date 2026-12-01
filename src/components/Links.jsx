@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import { t, useLocale } from "../locale";
 
 const links = [
@@ -43,7 +44,7 @@ export default function Links() {
       >
         {links.map((link) => (
           <a key={link.name} href={link.href} target="_blank" rel="noreferrer">
-            <span>{t(locale, link.name)} ↗</span>
+            <span>{t(locale, link.name)} <LinkArrow /></span>
             <span>{t(locale, link.detail)}</span>
           </a>
         ))}
@@ -52,7 +53,7 @@ export default function Links() {
         className="links-contact"
         href={`https://contact.nickesselman.nl${locale === "nl" ? "/nl/" : "/"}`}
       >
-        {locale === "nl" ? "Freelance werk? Neem contact op" : "Freelance work? Get in touch"} ↗
+        {locale === "nl" ? "Freelance werk? Neem contact op" : "Freelance work? Get in touch"} <LinkArrow />
       </a>
     </section>
   );

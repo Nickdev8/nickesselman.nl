@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import { useEffect, useMemo, useState } from "react";
 
 function buildWeeks(days = []) {
@@ -33,7 +34,7 @@ export function GithubSkeleton() {
           </div>
         ))}
       </div>
-      <span>GitHub ↗</span>
+      <span>GitHub <LinkArrow /></span>
     </div>
   );
 }
@@ -95,7 +96,7 @@ export default function GithubWidget() {
       ) : (
         <span>loading activity…</span>
       )}
-      <span>GitHub ↗</span>
+      <span>GitHub <LinkArrow /></span>
     </a>
   );
 }

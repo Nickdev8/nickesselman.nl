@@ -18,3 +18,5 @@
 - Verified 2026-10-09: Bloesem, Edith and Jayden have English/Dutch project pages. Cards link to project + website/game; source links live on project pages. `npm run build`, six prerender/sitemap checks, mobile layout and keyboard/carousel checks passed. Stories: `src/data/projectContent.js`; link labels: `src/data/projectLinks.js`.
 
 - 2026-11-27: Local-only CV notification migration to self-hosted ntfy; topic `nickesselman-nickcvdownload`. Private `.env.ntfy` supplies NTFY_TOKEN to Vite and Compose; nginx config is now a runtime template. Transfer ignored `.env.ntfy` separately before rebuild/deploy. No production changes. Production build and nginx template validation passed; delivery not yet tested.
+
+- Verified 2026-12-01: all Unicode link arrows replaced by shared decorative `src/components/LinkArrow.jsx` SVG to avoid iOS emoji rendering. Production build and all prerendered page arrow checks passed.

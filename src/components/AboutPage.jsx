@@ -1,3 +1,4 @@
+import LinkArrow from "./LinkArrow";
 import Footer from "./Footer";
 import SiteHeader from "./SiteHeader";
 import { localePath, useLocale } from "../locale";
@@ -89,19 +90,19 @@ export default function AboutPage() {
               target="_blank"
               rel="noreferrer"
             >
-              {dutch ? "Lees het verhaal" : "Read the story"} ↗
+              {dutch ? "Lees het verhaal" : "Read the story"} <LinkArrow />
             </a>
           </div>
         </section>
         <section className="about-end">
           <a className="text-link" href={localePath("/work/", locale)}>
-            {dutch ? "Bekijk mijn werk" : "See my work"} ↗
+            {dutch ? "Bekijk mijn werk" : "See my work"} <LinkArrow />
           </a>
           <a
             className="text-link"
             href={`https://contact.nickesselman.nl${dutch ? "/nl/" : "/"}`}
           >
-            {dutch ? "Neem contact op" : "Get in touch"} ↗
+            {dutch ? "Neem contact op" : "Get in touch"} <LinkArrow />
           </a>
         </section>
       </main>

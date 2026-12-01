@@ -225,7 +225,7 @@ const dutch = new Map([
   ["travel journals & build notes", "reisverhalen & bouwnotities"],
   ["the old internet", "het oude internet"],
   ["Travel Blog", "Reisblog"],
-  ["Contact Nick Esselman ↗", "Neem contact op met Nick Esselman ↗"],
+  ["Contact Nick Esselman", "Neem contact op met Nick Esselman"],
   [
     "I’m a full-stack developer at heart and a maker by nature. I build custom websites and web applications, then follow projects wherever they need to go: multiplayer VR, games, custom electronics, LED installations and PCBs. I learn by building the whole thing, testing it in the real setting, and shipping a version people can use.",
     "Ik ben in de kern een full-stack developer en van nature een maker. Ik bouw maatwerkwebsites en webapps, en volg een project daarna waar het heen moet: multiplayer-VR, games, eigen elektronica, LED-installaties en PCB's. Ik leer door het hele ding te bouwen, in de echte situatie te testen en een versie op te leveren die mensen kunnen gebruiken.",
@@ -268,7 +268,7 @@ const dutch = new Map([
     "Custom PCBs, firmware, LED systems, hardware prototypes and connected controls when a project needs software to meet the physical world.",
     "Eigen PCB's, firmware, LED-systemen, hardwareprototypes en verbonden bediening wanneer software de fysieke wereld moet raken.",
   ],
-  ["Contact Nick Esselman ↗", "Contact Nick Esselman ↗"],
+  ["Contact Nick Esselman", "Contact Nick Esselman"],
   ["Role", "Rol"],
   ["Tools", "Tools"],
   ["Status", "Status"],

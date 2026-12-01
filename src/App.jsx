@@ -1,3 +1,4 @@
+import LinkArrow from "./components/LinkArrow";
 import { useEffect, useRef, useState } from "react";
 
 import Footer from "./components/Footer";
@@ -86,7 +87,7 @@ export default function App() {
               </p>
             ) : null}
             <a className="text-link" href={localePath("/about/", locale)}>
-              {locale === "nl" ? "Over mij" : "About me"} ↗
+              {locale === "nl" ? "Over mij" : "About me"} <LinkArrow />
             </a>
           </div>
         </section>
